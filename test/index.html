@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soroban</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial; background-color: #f5deb3; text-align: center; }
+        .soroban { margin: 20px auto; width: 90%; max-width: 600px; }
+        .rod { display: flex; justify-content: center; margin: 5px 0; }
+        .bead { width: 40px; height: 30px; margin: 2px; border-radius: 5px; 
+                border: 2px solid #000; cursor: pointer; }
+        .upper-bead { background-color: #dc143c; }
+        .lower-bead { background-color: #1e90ff; }
+        .inactive { background-color: #c19a6b; }
+        .button { padding: 15px 25px; margin: 10px; font-size: 18px; 
+                 border: none; border-radius: 10px; color: white; cursor: pointer; }
+        .exercise { background-color: #8b4513; padding: 15px; margin: 10px; 
+                   border-radius: 10px; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Soroban</h1>
+    
+    <div class="exercise" id="exercise"></div>
+    
+    <div class="soroban" id="soroban"></div>
+    
+    <div style="font-size: 24px; margin: 20px;">
+        Valeur: <span id="value">0</span>
+    </div>
+    
+    <button class="button" style="background-color: green;" onclick="generateExercise()">M'exercer</button>
+    <button class="button" style="background-color: blue;" onclick="validateAnswer()">Valider</button>
+    
+    <div id="feedback" style="margin: 20px; font-size: 18px;"></div>
+
+    <script src="soroban.js"></script>
+</body>
+</html>
